@@ -95,7 +95,7 @@ def _box(value):
         if int(telematic[1]) <= 0:
             raise AgendaError("box_invalido")
         return f"box-telematico-{int(telematic[1])}"
-    match = re.fullmatch(r"(?:BOX(?: DE ATENCION)?[ #\-]*)?(\d{1,9})", label)
+    match = re.fullmatch(r"(?:BOX(?: DE ATENCION)?[ #-]*)?(\d{1,12})", label)
     if not match or int(match[1]) <= 0:
         raise AgendaError("box_invalido")
     return f"box-{int(match[1])}"
