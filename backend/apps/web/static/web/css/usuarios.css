@@ -1,0 +1,217 @@
+.panel-cabecera-usuarios {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    column-gap: 24px;
+    row-gap: 14px;
+}
+
+.barra-usuarios {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    margin-inline-start: auto;
+}
+
+.panel-cabecera-usuarios h2 {
+    scroll-margin-block-start: 1rem;
+}
+
+.acciones-usuario {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.tabla-usuarios th:last-child,
+.tabla-usuarios td:last-child {
+    width: 1%;
+}
+
+.paginacion-usuarios,
+.botones-paginacion-usuarios {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+}
+
+.paginacion-usuarios {
+    justify-content: space-between;
+    margin-top: 16px;
+    padding-inline: 22px;
+    color: var(--texto-secundario);
+}
+
+.pie-usuarios {
+    margin-top: 20px;
+    border-top: 1px solid var(--borde);
+    padding: 14px 22px 16px;
+    color: var(--texto-secundario);
+}
+
+.panel-usuarios > .estado-solicitud {
+    margin-inline: 22px;
+}
+
+dialog.modal-usuario-contenido {
+    width: min(800px, calc(100% - 24px));
+    padding: 0;
+}
+
+.modal-usuario-cabecera {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 20px 26px;
+    border-bottom: 1px solid var(--borde);
+}
+
+.modal-usuario-cabecera h2,
+.modal-confirmacion-contenido h2 {
+    margin: 0;
+    color: var(--azul-oscuro);
+    font-size: 22px;
+}
+
+.formulario-usuario {
+    padding: 24px 26px 26px;
+}
+
+.campos-formulario-usuario {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px 20px;
+    min-width: 0;
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+
+.campo-formulario {
+    display: grid;
+    align-content: start;
+    gap: 7px;
+    min-width: 0;
+}
+
+.campo-ancho-completo {
+    grid-column: 1 / -1;
+}
+
+.campo-formulario label {
+    font-weight: 600;
+}
+
+.campo-formulario input,
+.campo-formulario select {
+    width: 100%;
+    min-height: 44px;
+    border: 1px solid var(--borde);
+    border-radius: 8px;
+    padding: 0 12px;
+    background: var(--blanco);
+    color: var(--texto);
+    font-size: 16px;
+}
+
+.campo-formulario input:focus-visible,
+.campo-formulario select:focus-visible {
+    border-color: var(--azul);
+}
+
+.campo-formulario small {
+    color: var(--texto-secundario);
+    font-size: 13px;
+}
+
+.campo-password {
+    position: relative;
+}
+
+.campo-password input {
+    padding-inline-end: 52px;
+}
+
+.campo-password .boton-ver-password {
+    position: absolute;
+    inset: 0 1px 0 auto;
+    margin: auto 0;
+}
+
+.acciones-formulario-usuario,
+.acciones-confirmacion-usuario {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: 8px;
+    margin-top: 20px;
+}
+
+.acciones-formulario-usuario {
+    padding-top: 20px;
+    border-top: 1px solid var(--borde);
+}
+
+dialog.modal-confirmacion-contenido {
+    width: min(440px, calc(100% - 24px));
+    text-align: center;
+}
+
+.icono-confirmacion-usuario {
+    display: grid;
+    place-items: center;
+    width: 48px;
+    height: 48px;
+    margin: 0 auto 14px;
+    border-radius: 50%;
+    background: var(--rojo-claro);
+    color: var(--rojo);
+}
+
+.icono-confirmacion-usuario.activar {
+    background: var(--verde-claro);
+    color: var(--verde);
+}
+
+.modal-confirmacion-contenido p {
+    color: var(--texto-secundario);
+    overflow-wrap: anywhere;
+}
+
+.acciones-confirmacion-usuario {
+    justify-content: center;
+}
+
+@media (max-width: 600px) {
+    .barra-usuarios {
+        flex-basis: 100%;
+        margin-inline-start: 0;
+        margin-block-end: 12px;
+    }
+
+    .paginacion-usuarios,
+    .pie-usuarios {
+        padding-inline: 16px;
+    }
+
+    .panel-usuarios > .estado-solicitud {
+        margin-inline: 16px;
+    }
+
+    .campos-formulario-usuario {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .modal-usuario-cabecera,
+    .formulario-usuario {
+        padding: 16px;
+    }
+
+    .acciones-formulario-usuario > button,
+    .acciones-confirmacion-usuario > button {
+        flex: 1 1 auto;
+    }
+}

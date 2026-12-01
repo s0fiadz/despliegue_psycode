@@ -1,0 +1,30 @@
+{
+  "contract_version": "1.0",
+  "origin_revision": "59b250812459c0bafd775f1edd76e522215f85fa",
+  "sha256": {
+    "agenda-v1.schema.json": "a59a2a90975bbfaa519df59ccd0f02324add8b8521eb587102cf598ffcc2dfaf",
+    "audio-v2.schema.json": "250a20e5287be86c529fd474fa98bb2940306b0e170e0ef66b31fd1b20d43407",
+    "control-invalid.json": "570b44f24d31cd872ff50aa117c528521c0ae365e6f1b1a3d4f3d77ca28dfea6",
+    "control-v1.schema.json": "7d1b1150945910be8e5e9264420e6c5f6b7a036fe072efeccbdcb82dd7a2b0c7",
+    "control-valid.json": "6243d534b2fb4f90d3f9fb61c07a2a3793680c8d970f6d1e157d491b5c5ca577",
+    "smile-native-synthetic.json": "afcec6ac86fcbb932346f3884129fd8c0be397d659b2f4a87c5228c34341be83",
+    "smile-native-v1.schema.json": "a61bd796d3d5d3b999f8469677bceab073ab826466fc9664a0edb6adb66051ed",
+    "smile-synthetic.xlsx": "63acc4030569051491b904a244ac44c8911fab650bcc7de212c8ee7d7698538f",
+    "agent-events-v1.schema.json": "ccdedce6cacd987f576c59af0a158cb87c6a3302f6156cd5198276dda913b19f",
+    "capture-ended-v1.schema.json": "ff88561d3cc64ec17884651752e9a022114756b4e93b23b25fba3f04e70b1900",
+    "smile-room-catalogue-v1.schema.json": "ce8f0b34d179a55a66f44b108beaa7126f86a9a677b25d955335535ffbc7abbf",
+    "pc-installation-v2.schema.json": "ec21dd584f08dafb0690feb05631e1b2d5d9931ffd2e77d3bb16e2040e4d8e96",
+    "smile-collector-check-v1.schema.json": "de0d6462bf71adb4e1b545540a110efc4b1a2691e15a9b59f400eaf3677927d6",
+    "smile-collector-check-valid.json": "bec1de9dae76b9c685f19288c02e07ccfe96e9759c98a00b2c20dd80dc28e32f",
+    "audio-test-profile-v1.schema.json": "8d8e91a9681ace018dfd6ee30ae192a86970ab334b919b75b94ab0006ea4f27c",
+    "audio-test-profile-v2.schema.json": "a3dc057cbee06ede642e6c0ec15d0d7b2e575b4a946233ce33cdf6b7adcc5839",
+    "audio-test-fragment-details-v1.schema.json": "159886564138f8e100b99cb346d4c827f6de196e157fd90327b58ac1f026185b",
+    "smile-configuration-v1.schema.json": "84e1a1b0c8e45c98096628e2f9b7572a60f130a2f33f35054486b34122fd7bdf",
+    "smile-credentials-v1.schema.json": "a95490a8ba28f496845b45290df561770ae717624825ff426e33fbd36d9e6a9b"
+  },
+  "extensions": [
+    "agent.config.v1",
+    "agenda.smile-config.v1",
+    "agenda.smile-credentials.v1"
+  ]
+}

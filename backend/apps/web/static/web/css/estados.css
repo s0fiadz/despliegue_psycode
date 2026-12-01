@@ -1,0 +1,23 @@
+.estado-solicitud {
+    padding: 12px 16px;
+    border: 1px solid var(--borde);
+    border-radius: 10px;
+    background: var(--azul-claro);
+    color: var(--texto);
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+
+.estado-solicitud[data-estado="error"] {
+    border-color: var(--rojo);
+    background: var(--rojo-claro);
+    color: var(--rojo);
+}
+
+.estado-solicitud[data-estado="exito"] {
+    border-color: var(--verde);
+    background: var(--verde-claro);
+    color: var(--verde);
+}
+
+.estado-solicitud .boton-reintentar { display: flex; width: fit-content; margin-top: 10px; }

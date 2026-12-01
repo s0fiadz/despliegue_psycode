@@ -1,0 +1,70 @@
+.metricas-almacenamiento {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 150px), 1fr));
+    gap: 16px;
+    margin: 24px 0;
+}
+
+.metricas-almacenamiento > div {
+    padding: 16px;
+    border: 1px solid var(--borde);
+    border-radius: 10px;
+    background: var(--fondo);
+}
+
+.metricas-almacenamiento dt {
+    color: var(--texto-secundario);
+}
+
+.metricas-almacenamiento dd {
+    margin: 10px 0 0;
+    color: var(--azul-oscuro);
+    font-size: 22px;
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+    overflow-wrap: anywhere;
+}
+
+.ejecucion-almacenamiento {
+    display: grid;
+    grid-template-columns: minmax(150px, 1fr) 2fr;
+    gap: 12px 24px;
+}
+
+.ejecucion-almacenamiento dd {
+    margin: 0;
+    overflow-wrap: anywhere;
+}
+
+.subtitulo-almacenamiento {
+    margin: 28px 0 16px;
+    font-size: 20px;
+}
+
+.panel-configuracion .acciones-configuracion {
+    margin-top: 16px;
+}
+
+dialog.dialogo-almacenamiento {
+    width: min(560px, calc(100% - 24px));
+}
+
+.dialogo-almacenamiento h2 {
+    margin-top: 0;
+    color: var(--azul-oscuro);
+}
+
+.dialogo-almacenamiento .acciones-configuracion {
+    justify-content: flex-end;
+}
+
+@media (max-width: 600px) {
+    .ejecucion-almacenamiento {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 4px;
+    }
+
+    .ejecucion-almacenamiento dd {
+        margin-bottom: 12px;
+    }
+}

@@ -1,0 +1,23 @@
+.venv/
+.venv-pip/
+.env
+.env.*
+!.env.example
+.local/
+staticfiles/
+*.sqlite3
+*.sqlite3-*
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.DS_Store
+.agents
+
+# Informes y paquetes de entrega generados localmente
+/entregables/
+
+/frontend/node_modules/
+/backend/apps/web/static/web/react/
